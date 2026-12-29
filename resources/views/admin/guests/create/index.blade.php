@@ -167,10 +167,6 @@
                         Guardar
                     </button>
 
-                    <a href="{{ route('admin.guests.index') }}"
-                       class="btn btn-secondary">
-                        Cancelar
-                    </a>
                 </div>
 
             </form>

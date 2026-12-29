@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\GuestController;
+use App\Http\Controllers\RoomTypeController;
 use Illuminate\Support\Facades\Route;
 
 Route::view('/dashboard', 'admin.dashboard.index')
@@ -19,3 +20,11 @@ Route::prefix('guests')
         Route::put('/{guest}', 'update')->name('update');
         Route::delete('/{guest}', 'destroy')->name('destroy');
     });
+
+Route::get('room-types/report', [RoomTypeController::class, 'report'])
+    ->name('room-types.report');
+
+Route::patch('room-types/{roomType}/toggle-status', [RoomTypeController::class, 'toggleStatus'])
+    ->name('room-types.toggle-status');
+
+Route::resource('room-types', RoomTypeController::class);

@@ -32,6 +32,7 @@
                 <ul aria-expanded="false">
                     <li><a href="{{ route('admin.dashboard') }}">Painel</a></li>
                     <li><a href="{{ route('admin.guests.index') }}">Hóspedes</a></li>
+                    <li><a href="{{ route('admin.room-types.index') }}">Tipos de quartos</a></li>
                 </ul>
             </li>
         </ul>
